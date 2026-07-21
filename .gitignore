@@ -1,0 +1,22 @@
+# MATLAB
+*.m~
+*.asv
+*.fig
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Downloaded data (keep .mat in output, but ignore raw .nc files)
+preprocessing/*.nc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

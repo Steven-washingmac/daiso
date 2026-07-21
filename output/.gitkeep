@@ -1,0 +1,4 @@
+# .mat 文件输出目录
+# .mat files output directory
+# 预处理脚本 (process_wind_data.py) 生成的 .mat 文件会放在这里
+# Generated .mat files from preprocessing go here
